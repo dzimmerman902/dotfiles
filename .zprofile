@@ -1,3 +1,7 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/devinzimmerman/.docker/bin"
+# End of Docker Desktop section.
+
 # Login-shell environment: Homebrew, Python and SnowSQL.
 if [[ -x /opt/homebrew/bin/brew ]]; then
   eval "$(/opt/homebrew/bin/brew shellenv)"

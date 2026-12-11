@@ -7,6 +7,23 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        }
+      },
+      "enable_lsp_tasks": true
+    }
+  },
   "restore_on_startup": "last_session",
   "vim_mode": true,
   "seed_search_query_from_cursor": "never",
@@ -14,8 +31,23 @@
     "toggle_relative_line_numbers": true
   },
   "agent": {
+    "sandbox_permissions": {
+      "allow_unsandboxed": true
+    },
     "tool_permissions": {
       "tools": {
+        "skill": {
+          "default": "allow"
+        },
+        "write_file": {
+          "default": "allow"
+        },
+        "create_directory": {
+          "default": "allow"
+        },
+        "fetch": {
+          "default": "allow"
+        },
         "delete_path": {
           "default": "allow"
         },
@@ -45,6 +77,7 @@
   "agent_servers": {
     "codex-acp": {
       "default_config_options": {
+        "collaboration_mode": "default",
         "model": "gpt-6.1-sol"
       },
       "type": "registry"
