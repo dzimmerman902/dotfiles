@@ -31,6 +31,12 @@
     "toggle_relative_line_numbers": true
   },
   "agent": {
+    "default_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6.2-sol",
+      "enable_thinking": true,
+      "effort": "low"
+    },
     "sandbox_permissions": {
       "allow_unsandboxed": true
     },
