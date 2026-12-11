@@ -14,6 +14,10 @@
       "ctrl-left": "vim::ResizePaneRight",
       "ctrl-up": "vim::ResizePaneUp",
       "ctrl-down": "vim::ResizePaneDown",
+
+      // Reorder the active project in the projects/threads sidebar.
+      "ctrl-alt-shift-up": "multi_workspace::MoveProjectUp",
+      "ctrl-alt-shift-down": "multi_workspace::MoveProjectDown",
     },
   },
   {
@@ -292,6 +296,18 @@
       "escape": "git_panel::FocusChanges",
       "tab": "git_panel::FocusChanges",
       "shift-tab": "git_panel::FocusChanges",
+    },
+  },
+  {
+    // Scroll the rendered Markdown preview with Vim-style keys.
+    "context": "MarkdownPreview",
+    "bindings": {
+      "j": "markdown::ScrollDown",
+      "k": "markdown::ScrollUp",
+
+      // Keep tab navigation available when a preview has focus.
+      "shift-h": "pane::ActivatePreviousItem",
+      "shift-l": "pane::ActivateNextItem",
     },
   },
   {

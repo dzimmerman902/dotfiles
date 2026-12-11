@@ -32,6 +32,10 @@ Recorded: 2026-11-03. Based on the current local `~/.config/zed/keymap.json` and
 
 ## Custom bindings
 
+In a focused Markdown preview, `j` scrolls down and `k` scrolls up by approximately one visual line (`markdown::ScrollDown` / `markdown::ScrollUp`). `Shift+H` / `Shift+L` switch to the previous / next tab (`pane::ActivatePreviousItem` / `pane::ActivateNextItem`), matching editor normal mode. Click the rendered preview first to give it focus.
+
+Move the active project up or down in the projects/threads sidebar with `Ctrl+Alt+Shift+Up` / `Ctrl+Alt+Shift+Down` (`multi_workspace::MoveProjectUp` / `multi_workspace::MoveProjectDown`). On macOS, Alt is Option. These shortcuts apply in all modes.
+
 ### Resize the focused area: all modes
 
 Focus the editor split, project sidebar, chat, terminal, or another dock panel, then hold Control and press an arrow. These bindings also apply while typing in an editor or chat input.

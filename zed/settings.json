@@ -22,6 +22,33 @@
         }
       },
       "enable_lsp_tasks": true
+    },
+    "eslint": {
+      "settings": {
+        "validate": "on",
+        "run": "onType",
+        "nodePath": null,
+        "workingDirectory": { "mode": "auto" },
+        "codeActionOnSave": { "enable": false }
+      }
+    }
+  },
+  "soft_wrap": "none",
+  "languages": {
+    "JavaScript": {
+      "language_servers": ["eslint", "..."]
+    },
+    "TypeScript": {
+      "language_servers": ["eslint", "..."]
+    },
+    "TSX": {
+      "language_servers": ["eslint", "..."]
+    },
+    "Vue.js": {
+      "language_servers": ["eslint", "..."]
+    },
+    "Markdown": {
+      "soft_wrap": "none"
     }
   },
   "restore_on_startup": "last_session",
